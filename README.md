@@ -14,6 +14,7 @@ The interface is organized like a task-management console:
 <img width="1919" height="1034" alt="LTS2" src="https://github.com/user-attachments/assets/8b7afd2c-f7c1-493c-8b31-8ff8faa02ab8" />
 <img width="1919" height="1034" alt="LTS" src="https://github.com/user-attachments/assets/d8319ab4-7ffd-4c11-bb99-9775ef00ccb4" />
 <img width="1919" height="1034" alt="LTS3" src="https://github.com/user-attachments/assets/cdb0c28f-d5b0-4f67-9607-ad55d00f1ef3" />
+<img width="1919" height="1035" alt="Cron" src="https://github.com/user-attachments/assets/6480fbd2-b4b7-43e0-8ea0-72ba0c635344" />
 
 ## How Linux Task Scheduler Works
 <img width="712" height="652" alt="Topology" src="https://github.com/user-attachments/assets/d90332fd-dfd4-4850-bd7d-52f9d1044c8e" />

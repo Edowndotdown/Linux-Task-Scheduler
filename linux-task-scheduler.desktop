@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Linux Task Scheduler
+Comment=Manage cron and systemd tasks locally or over SSH
+Exec=linux-task-scheduler
+Icon=linux-task-scheduler
+Terminal=false
+Categories=System;Settings;
+StartupNotify=true

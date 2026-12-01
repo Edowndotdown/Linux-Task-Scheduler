@@ -1,0 +1,4 @@
+include README.md
+include LICENSE
+include linux-task-scheduler.desktop
+include src/linux_task_scheduler/Logo.png

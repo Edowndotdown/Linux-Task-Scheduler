@@ -21,12 +21,21 @@ The interface is organized like a task-management console:
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=linux+task+scheduler%2Flinux+task+scheduler&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=linux task scheduler/linux task scheduler&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=linux task scheduler/linux task scheduler&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=linux task scheduler/linux task scheduler&type=date&legend=top-left" />
- </picture>
+<a href="https://www.star-history.com/?repos=linux-task-scheduler/linux-task-scheduler&type=date&legend=top-left">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://api.star-history.com/chart?repos=linux-task-scheduler/linux-task-scheduler&type=date&theme=dark&legend=top-left"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://api.star-history.com/chart?repos=linux-task-scheduler/linux-task-scheduler&type=date&legend=top-left"
+    />
+    <img
+      alt="Star History Chart"
+      src="https://api.star-history.com/chart?repos=linux-task-scheduler/linux-task-scheduler&type=date&legend=top-left"
+    />
+  </picture>
 </a>
 
 ## Installation

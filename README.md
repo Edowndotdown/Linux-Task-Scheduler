@@ -19,6 +19,15 @@ The interface is organized like a task-management console:
 ## How Linux Task Scheduler Works
 <img width="712" height="652" alt="Topology" src="https://github.com/user-attachments/assets/d90332fd-dfd4-4850-bd7d-52f9d1044c8e" />
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=linux+task+scheduler%2Flinux+task+scheduler&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=linux task scheduler/linux task scheduler&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=linux task scheduler/linux task scheduler&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=linux task scheduler/linux task scheduler&type=date&legend=top-left" />
+ </picture>
+</a>
 
 ## Installation
 
